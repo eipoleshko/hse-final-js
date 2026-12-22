@@ -1,4 +1,4 @@
-import { Warrior, Archer, Mage, Dwarf, Crossbowman, Demiurge } from "./players/index.js";
+import { Warrior, Archer, Mage, Dwarf, Crossbowman, Demiurge } from "./rpg/players/index.js";
 import { play } from "./rpg/autobattle.js";
 
 play([
